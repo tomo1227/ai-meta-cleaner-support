@@ -18,9 +18,16 @@
     </section>
     <div class="entries">
       <article class="card">
-        <p class="badge version">準備中</p>
-        <h2>最初のリリースに向けて準備中です</h2>
-        <p>公開されたバージョンの変更点は、ここに掲載します。</p>
+        <p class="badge version">初版</p>
+        <h2 id="version-1-0-0">v1.0.0</h2>
+        <ul class="feature-list">
+          <li><strong>AI メタデータを検出・削除</strong>JPEG、PNG、WebP、HEIC、HEIF、AVIF の画像から、AI の生成条件、ツール名、C2PA などを見つけて取り除きます。画素データはそのままコピーするため、画質は変わりません。</li>
+          <li><strong>複数の写真をまとめて処理</strong>写真を複数取り込むと一覧に並び、ドラッグで範囲選択して、まとめて削除・保存できます。AI メタデータのある写真には目印が付きます。</li>
+          <li><strong>1枚ずつ確認</strong>写真を開くと、見つかった AI メタデータを項目ごとに確認できます。</li>
+          <li><strong>AI 以外のメタデータも削除</strong>オプションをオンにすると、撮影日時、位置情報、カメラの情報なども取り除きます。カラープロファイルと画像の向きは残ります。</li>
+          <li><strong>保存先</strong>iPhone では写真ライブラリに、Mac では保存先を選んでファイルかフォルダに保存します。元の写真は変更しません。</li>
+          <li><strong>一覧から外す</strong>写真を一覧から外せます。元の写真は消えません。</li>
+        </ul>
       </article>
     </div>
   </main>
