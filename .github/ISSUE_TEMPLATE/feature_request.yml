@@ -1,19 +1,19 @@
-name: 機能の要望
-description: AIMetaCleaner に追加してほしい機能や改善を提案する
+name: Feature request
+description: Suggest a feature or an improvement for AIMetaCleaner
 body:
   - type: markdown
     attributes:
       value: |
-        投稿は公開されます。個人情報や非公開の写真は添付しないでください。
+        Posts are public. Do not attach personal information or private photos.
   - type: textarea
     id: goal
     attributes:
-      label: やりたいこと・困っていること
-      description: どんな場面で、何ができると助かるかを書いてください。
+      label: What you want to do, or what is difficult
+      description: Describe the situation and what would help you.
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: 希望する機能や改善（任意）
-      description: 操作や画面のイメージがあれば書いてください。具体的な案がなくても投稿できます。
+      label: Suggested feature or improvement (optional)
+      description: Describe how it could work or look, if you have an idea. You can post without one.

@@ -1,0 +1,68 @@
+name: 不具合報告
+description: AIMetaCleaner で起きた不具合を報告する
+body:
+  - type: markdown
+    attributes:
+      value: |
+        投稿は公開されます。個人情報や非公開の写真は添付しないでください。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 使っている機器
+      options:
+        - Mac
+        - iPhone
+        - iPad
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: どの画面で何をしたときに問題が起きたか、順番に書いてください。
+      placeholder: |
+        1. 写真を3枚取り込む
+        2. 一覧で2枚目を選ぶ
+        3. 「削除して保存」を押す
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際に起きたこと
+      description: エラーメッセージが表示された場合は、その内容も書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動作
+    validations:
+      required: true
+  - type: input
+    id: file-format
+    attributes:
+      label: 写真の形式
+      description: 問題が起きた写真の形式を書いてください。分からない場合は空欄で構いません。
+      placeholder: "例: HEIC、PNG"
+  - type: input
+    id: app-version
+    attributes:
+      label: AIMetaCleaner のバージョン
+      description: 分からない場合は「不明」と書いてください。
+      placeholder: "例: 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS のバージョン
+      description: 分からない場合は「不明」と書いてください。
+      placeholder: "例: macOS 27.2、iOS 27.2"
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: 補足（任意）
+      description: 発生頻度や、個人情報・非公開の写真が含まれていないスクリーンショットなどがあれば添えてください。
