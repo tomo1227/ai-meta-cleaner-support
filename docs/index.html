@@ -1,0 +1,75 @@
+---
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI で作られた画像のメタデータを確認し、画質を変えずに取り除く AIMetaCleaner の使い方とお問い合わせ先。">
+  <title>AIMetaCleaner サポート</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+{% include site-header.html current="support" %}
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">サポートセンター</p>
+      <h1 id="page-title">AIMetaCleaner サポート</h1>
+      <p>AIMetaCleaner は、AI で作られた画像に残るメタデータ（AI メタデータ）を確認し、画質を変えずに取り除く Mac / iPhone アプリです。</p>
+      <div class="actions">
+        <a class="button primary" href="#guide">使い方を見る</a>
+        <a class="button" href="news.html">お知らせを見る</a>
+      </div>
+    </section>
+
+    <div class="support-grid">
+      <section class="card" aria-labelledby="guide">
+        <h2 id="guide">使い方</h2>
+        <ol class="feature-list">
+          <li><strong>1. 写真を取り込む</strong>「写真を選択」から選ぶか、写真をドラッグ＆ドロップします。複数枚をまとめて取り込めます。</li>
+          <li><strong>2. 一覧で選ぶ</strong>写真の上をドラッグすると、まとめて選べます。右上の丸を押すと1枚ずつ選べます。</li>
+          <li><strong>3. 削除して保存</strong>選んだ写真の AI メタデータを取り除いて保存します。iPhone は写真ライブラリに、Mac は選んだフォルダに保存されます。</li>
+          <li><strong>4. 1枚ずつ確認</strong>写真をタップすると、見つかった AI メタデータを項目ごとに確認できます。</li>
+        </ol>
+      </section>
+      <section class="card" aria-labelledby="contact">
+        <h2 id="contact">お問い合わせ</h2>
+        <p>不具合の報告や機能のご要望は <a href="https://github.com/tomo1227/ai-meta-cleaner/issues">AIMetaCleaner の GitHub Issues</a> へお寄せください。投稿には GitHub のアカウントが必要です。</p>
+        <p class="small">不具合の報告には、アプリと OS のバージョン、読み込んだ写真の形式、何をしたときに何が起きたかを添えてください。投稿は公開されるため、個人情報や非公開の写真は添付しないでください。</p>
+      </section>
+    </div>
+
+    <section class="card faq" aria-labelledby="faq">
+      <h2 id="faq">よくある質問</h2>
+      <details>
+        <summary>AI メタデータとは何ですか？</summary>
+        <p>AI 画像生成ツールが画像に書き込む情報です。生成条件（プロンプトや設定値）、ツール名、C2PA（画像の来歴を示す情報）などがあります。</p>
+      </details>
+      <details>
+        <summary>削除すると画質は変わりますか？</summary>
+        <p>変わりません。画素データはそのままコピーし、再圧縮はしません。</p>
+      </details>
+      <details>
+        <summary>対応している形式は？</summary>
+        <p>JPEG、PNG、WebP、HEIC、HEIF、AVIF に対応しています。ほかの形式は、開けても AI メタデータを削除できない場合があります。</p>
+      </details>
+      <details>
+        <summary>「AI メタデータは見つかりませんでした」と表示されました。</summary>
+        <p>AI の情報を含んでいないか、アプリが知らないツールで作られた可能性があります。見つからなかった写真は保存の対象になりません。</p>
+      </details>
+      <details>
+        <summary>撮影日時や位置情報も消したい</summary>
+        <p>「AI 以外のメタデータも削除」にチェックを入れると、撮影日時、位置情報、カメラの情報なども取り除きます。カラープロファイルと画像の向きは残ります。HDR 写真は SDR になることがあります。</p>
+      </details>
+      <details>
+        <summary>写真を一覧から外すと、元の写真も消えますか？</summary>
+        <p>消えません。一覧から外すのはアプリの中の操作だけです。元の写真はそのまま残ります。</p>
+      </details>
+      <details>
+        <summary>処理した写真はどこに保存されますか？</summary>
+        <p>元の写真とは別のファイルとして保存され、名前に「-cleaned」が付きます。iPhone では写真ライブラリに、Mac では選んだフォルダに保存されます。</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
