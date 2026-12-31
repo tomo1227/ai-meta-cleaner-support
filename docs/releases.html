@@ -1,32 +1,33 @@
 ---
 ---
 <!doctype html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AIMetaCleaner のバージョンごとの変更点。">
-  <title>リリースノート | AIMetaCleaner</title>
+  <meta name="description" content="What changed in each version of AIMetaCleaner.">
+  <title>Release notes | AIMetaCleaner</title>
   <link rel="stylesheet" href="style.css">
+{% include language.html lang="en" page="releases.html" %}
 </head>
 <body>
-{% include site-header.html current="releases" %}
+{% include site-header.html lang="en" current="releases" page="releases.html" %}
   <main>
     <section class="hero" aria-labelledby="page-title">
-      <h1 id="page-title">リリースノート</h1>
-      <p>AIMetaCleaner のバージョンごとの変更点をまとめています。</p>
+      <h1 id="page-title">Release notes</h1>
+      <p>What changed in each version of AIMetaCleaner.</p>
     </section>
     <div class="entries">
       <article class="card">
-        <p class="badge version">初版</p>
+        <p class="badge version">First version</p>
         <h2 id="version-1-0-0">v1.0.0</h2>
         <ul class="feature-list">
-          <li><strong>AI メタデータを検出・削除</strong>JPEG、PNG、WebP、HEIC、HEIF、AVIF の画像から、AI の生成条件、ツール名、C2PA などを見つけて取り除きます。画素データはそのままコピーするため、画質は変わりません。</li>
-          <li><strong>複数の写真をまとめて処理</strong>写真を複数取り込むと一覧に並び、ドラッグで範囲選択して、まとめて削除・保存できます。AI メタデータのある写真には目印が付きます。</li>
-          <li><strong>1枚ずつ確認</strong>写真を開くと、見つかった AI メタデータを項目ごとに確認できます。</li>
-          <li><strong>AI 以外のメタデータも削除</strong>オプションをオンにすると、撮影日時、位置情報、カメラの情報なども取り除きます。カラープロファイルと画像の向きは残ります。</li>
-          <li><strong>保存先</strong>iPhone では写真ライブラリに、Mac では保存先を選んでファイルかフォルダに保存します。元の写真は変更しません。</li>
-          <li><strong>一覧から外す</strong>写真を一覧から外せます。元の写真は消えません。</li>
+          <li><strong>Find and remove AI metadata</strong>Finds generation settings, tool names, C2PA data and more in JPEG, PNG, WebP, HEIC, HEIF and AVIF images, and removes them. The image data is copied as it is, so there is no loss of quality.</li>
+          <li><strong>Clean several photos at once</strong>Photos are shown in a list, where you can drag to select several, then clean and save them together. Photos with AI metadata are marked.</li>
+          <li><strong>Check a single photo</strong>Open a photo to see each piece of AI metadata that was found.</li>
+          <li><strong>Remove other metadata, too</strong>An option also removes the date, location, camera and other metadata. The color profile and orientation stay.</li>
+          <li><strong>Saving</strong>Photos are saved to your photo library on iPhone, or to a file or folder you choose on Mac. The originals are not changed.</li>
+          <li><strong>Remove from list</strong>Take photos out of the list. The originals are not deleted.</li>
         </ul>
       </article>
     </div>

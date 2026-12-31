@@ -1,0 +1,10 @@
+  <link rel="alternate" hreflang="en" href="{% if include.lang == "ja" %}../{% else %}./{% endif %}{{ include.page }}">
+  <link rel="alternate" hreflang="ja" href="{% unless include.lang == "ja" %}ja/{% else %}./{% endunless %}{{ include.page }}">
+{% unless include.lang == "ja" %}  <script>
+    // Sends Japanese visitors to the Japanese page. Links within the site are
+    // followed as they are, so that the language can still be switched.
+    if (/^ja\b/i.test(navigator.language) && !document.referrer.startsWith(location.origin + "/")) {
+      location.replace("ja/{{ include.page }}" + location.hash);
+    }
+  </script>
+{% endunless %}

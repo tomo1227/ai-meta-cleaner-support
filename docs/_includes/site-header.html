@@ -1,9 +1,21 @@
-  <header class="site-header">
+{% if include.lang == "ja" %}  <header class="site-header">
     <nav aria-label="サイト内ナビゲーション">
       <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>AIMetaCleaner</a>
       <a href="./"{% if include.current == "support" %} aria-current="page"{% endif %}>サポート</a>
       <a href="news.html"{% if include.current == "news" %} aria-current="page"{% endif %}>お知らせ</a>
       <a href="releases.html"{% if include.current == "releases" %} aria-current="page"{% endif %}>リリースノート</a>
       <a href="privacy.html"{% if include.current == "privacy" %} aria-current="page"{% endif %}>プライバシーポリシー</a>
+      <a href="../{{ include.page }}" lang="en" hreflang="en">English</a>
     </nav>
   </header>
+{% else %}  <header class="site-header">
+    <nav aria-label="Site navigation">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>AIMetaCleaner</a>
+      <a href="./"{% if include.current == "support" %} aria-current="page"{% endif %}>Support</a>
+      <a href="news.html"{% if include.current == "news" %} aria-current="page"{% endif %}>News</a>
+      <a href="releases.html"{% if include.current == "releases" %} aria-current="page"{% endif %}>Release notes</a>
+      <a href="privacy.html"{% if include.current == "privacy" %} aria-current="page"{% endif %}>Privacy policy</a>
+      <a href="ja/{{ include.page }}" lang="ja" hreflang="ja">日本語</a>
+    </nav>
+  </header>
+{% endif %}

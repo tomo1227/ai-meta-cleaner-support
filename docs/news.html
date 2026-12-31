@@ -1,26 +1,27 @@
 ---
 ---
 <!doctype html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AIMetaCleaner からのお知らせ。">
-  <title>お知らせ | AIMetaCleaner</title>
+  <meta name="description" content="News about AIMetaCleaner.">
+  <title>News | AIMetaCleaner</title>
   <link rel="stylesheet" href="style.css">
+{% include language.html lang="en" page="news.html" %}
 </head>
 <body>
-{% include site-header.html current="news" %}
+{% include site-header.html lang="en" current="news" page="news.html" %}
   <main>
     <section class="hero" aria-labelledby="page-title">
-      <h1 id="page-title">お知らせ</h1>
-      <p>AIMetaCleaner やサポートサイトに関するご案内です。</p>
+      <h1 id="page-title">News</h1>
+      <p>News about AIMetaCleaner and this support site.</p>
     </section>
     <div class="entries">
       <article class="card">
-        <p class="badge">サイト情報</p>
-        <h2>サポートサイトを開設しました</h2>
-        <p><a href="./">AIMetaCleaner サポート</a>で使い方、よくある質問、お問い合わせ先を確認できます。リリース後の変更点は<a href="releases.html">リリースノート</a>に掲載します。</p>
+        <p class="badge">Site</p>
+        <h2>The support site is open</h2>
+        <p><a href="./">AIMetaCleaner Support</a> explains how to use the app, answers frequently asked questions and tells you how to contact us. Changes to the app are listed in the <a href="releases.html">release notes</a>.</p>
       </article>
     </div>
   </main>

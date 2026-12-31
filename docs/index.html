@@ -1,73 +1,74 @@
 ---
 ---
 <!doctype html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AI で作られた画像のメタデータを確認し、画質を変えずに取り除く AIMetaCleaner の使い方とお問い合わせ先。">
-  <title>AIMetaCleaner サポート</title>
+  <meta name="description" content="How to use AIMetaCleaner, which finds and removes the metadata of AI-generated images without losing quality, and how to contact us.">
+  <title>AIMetaCleaner Support</title>
   <link rel="stylesheet" href="style.css">
+{% include language.html lang="en" page="" %}
 </head>
 <body>
-{% include site-header.html current="support" %}
+{% include site-header.html lang="en" current="support" page="" %}
   <main>
     <section class="hero" aria-labelledby="page-title">
-      <p class="eyebrow">サポートセンター</p>
-      <h1 id="page-title">AIMetaCleaner サポート</h1>
-      <p>AIMetaCleaner は、AI で作られた画像に残るメタデータ（AI メタデータ）を確認し、画質を変えずに取り除く Mac / iPhone アプリです。</p>
+      <p class="eyebrow">Support center</p>
+      <h1 id="page-title">AIMetaCleaner Support</h1>
+      <p>AIMetaCleaner is an app for Mac and iPhone that shows the metadata left in AI-generated images (AI metadata) and removes it without losing image quality.</p>
       <div class="actions">
-        <a class="button primary" href="#guide">使い方を見る</a>
-        <a class="button" href="news.html">お知らせを見る</a>
+        <a class="button primary" href="#guide">How to use</a>
+        <a class="button" href="news.html">Read the news</a>
       </div>
     </section>
 
     <div class="support-grid">
       <section class="card" aria-labelledby="guide">
-        <h2 id="guide">使い方</h2>
+        <h2 id="guide">How to use</h2>
         <ol class="feature-list">
-          <li><strong>1. 写真を取り込む</strong>「写真を選択」から選ぶか、写真をドラッグ＆ドロップします。複数枚をまとめて取り込めます。</li>
-          <li><strong>2. 一覧で選ぶ</strong>写真の上をドラッグすると、まとめて選べます。右上の丸を押すと1枚ずつ選べます。</li>
-          <li><strong>3. 削除して保存</strong>選んだ写真の AI メタデータを取り除いて保存します。iPhone は写真ライブラリに、Mac は選んだフォルダに保存されます。</li>
-          <li><strong>4. 1枚ずつ確認</strong>写真をタップすると、見つかった AI メタデータを項目ごとに確認できます。</li>
+          <li><strong>1. Add photos</strong>Select “Choose photos”, or drag and drop them. You can add several at once.</li>
+          <li><strong>2. Select in the list</strong>Drag across the photos to select several. To select one photo, use the circle in its top corner.</li>
+          <li><strong>3. Remove and save</strong>Removes the AI metadata from the selected photos and saves them: to your photo library on iPhone, or to a folder you choose on Mac.</li>
+          <li><strong>4. Check a single photo</strong>Open a photo to see each piece of AI metadata that was found.</li>
         </ol>
       </section>
       <section class="card" aria-labelledby="contact">
-        <h2 id="contact">お問い合わせ</h2>
-        <p>不具合の報告や機能のご要望は <a href="https://github.com/tomo1227/ai-meta-cleaner/issues">AIMetaCleaner の GitHub Issues</a> へお寄せください。投稿には GitHub のアカウントが必要です。</p>
-        <p class="small">不具合の報告には、アプリと OS のバージョン、読み込んだ写真の形式、何をしたときに何が起きたかを添えてください。投稿は公開されるため、個人情報や非公開の写真は添付しないでください。</p>
+        <h2 id="contact">Contact</h2>
+        <p>Please report problems and request features in the <a href="https://github.com/tomo1227/ai-meta-cleaner-support/issues">AIMetaCleaner GitHub Issues</a>. You need a GitHub account to post.</p>
+        <p class="small">When you report a problem, please include the versions of the app and the OS, the format of the photo, what you did and what happened. Posts are public, so do not attach personal information or private photos.</p>
       </section>
     </div>
 
     <section class="card faq" aria-labelledby="faq">
-      <h2 id="faq">よくある質問</h2>
+      <h2 id="faq">Frequently asked questions</h2>
       <details>
-        <summary>AI メタデータとは何ですか？</summary>
-        <p>AI 画像生成ツールが画像に書き込む情報です。生成条件（プロンプトや設定値）、ツール名、C2PA（画像の来歴を示す情報）などがあります。</p>
+        <summary>What is AI metadata?</summary>
+        <p>Information that AI image generators write into an image, such as the prompt and settings, the name of the tool, and C2PA data, which describes where an image came from.</p>
       </details>
       <details>
-        <summary>削除すると画質は変わりますか？</summary>
-        <p>変わりません。画素データはそのままコピーし、再圧縮はしません。</p>
+        <summary>Does removing it change the image quality?</summary>
+        <p>No. The image data is copied as it is and is not compressed again.</p>
       </details>
       <details>
-        <summary>対応している形式は？</summary>
-        <p>JPEG、PNG、WebP、HEIC、HEIF、AVIF に対応しています。ほかの形式は、開けても AI メタデータを削除できない場合があります。</p>
+        <summary>Which formats are supported?</summary>
+        <p>JPEG, PNG, WebP, HEIC, HEIF and AVIF. Some other formats can be opened, but their metadata cannot be removed.</p>
       </details>
       <details>
-        <summary>「AI メタデータは見つかりませんでした」と表示されました。</summary>
-        <p>AI の情報を含んでいないか、アプリが知らないツールで作られた可能性があります。見つからなかった写真は保存の対象になりません。</p>
+        <summary>The app says “No AI metadata found.”</summary>
+        <p>The image may contain no AI information, or it may come from a tool that the app does not know. Such photos are not saved unless you also choose to remove other metadata.</p>
       </details>
       <details>
-        <summary>撮影日時や位置情報も消したい</summary>
-        <p>「AI 以外のメタデータも削除」にチェックを入れると、撮影日時、位置情報、カメラの情報なども取り除きます。カラープロファイルと画像の向きは残ります。HDR 写真は SDR になることがあります。</p>
+        <summary>Can I remove the date and location, too?</summary>
+        <p>Yes. Turn on “Also remove other metadata” to remove the date, location, camera and all other metadata. The color profile and orientation stay. HDR photos may become SDR.</p>
       </details>
       <details>
-        <summary>写真を一覧から外すと、元の写真も消えますか？</summary>
-        <p>消えません。一覧から外すのはアプリの中の操作だけです。元の写真はそのまま残ります。</p>
+        <summary>Does “Remove from list” delete the original photo?</summary>
+        <p>No. It only takes the photo out of the list in the app. The original stays where it is.</p>
       </details>
       <details>
-        <summary>処理した写真はどこに保存されますか？</summary>
-        <p>元の写真とは別のファイルとして保存され、名前に「-cleaned」が付きます。iPhone では写真ライブラリに、Mac では選んだフォルダに保存されます。</p>
+        <summary>Where are the cleaned photos saved?</summary>
+        <p>They are saved as separate files with “-cleaned” added to the name: in your photo library on iPhone, or in the location you choose on Mac.</p>
       </details>
     </section>
   </main>
